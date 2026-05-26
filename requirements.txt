@@ -1,0 +1,14 @@
+# Frontend
+streamlit
+
+# ML / Watermark
+torch
+torchvision
+numpy
+
+# Image / Video
+opencv-python-headless
+
+# Utils
+Pillow
+reportlab
